@@ -98,9 +98,9 @@ Regular Expressions: a regular expression is a sequence of characters that defin
 
 ## Newick Utility
 
-The newick utility is another set of useful commands that we frequently use for many purposes like rerooting, displaying, getting leafsets, computing branch lengths, editing trees, contracting low branches, collapsing trees into clades, et. You would download the latest version here:
+*The newick utility is another set of useful commands that we frequently use for many purposes like rerooting, displaying, getting leafsets, computing branch lengths, editing trees, contracting low branches, collapsing trees into clades, et. You would download the latest version [here](http://cegg.unige.ch/newick_utils).
 
-	http://cegg.unige.ch/newick_utils
+	
 
 They provided examples and tutorial that you would use.
 
