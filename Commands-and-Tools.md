@@ -2,7 +2,7 @@
 
 There are plenty of bash commands that we use to summarize results and do many other things. These are handy tools. The main useful commands that might want to look and become comfortable with to use are listed below
 
-### Sed
+#### Sed
 sed (stream editor) is a Unix utility that parses and transforms text, using a simple, compact programming language. 
 
 #### Grep
