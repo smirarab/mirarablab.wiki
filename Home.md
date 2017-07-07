@@ -271,3 +271,4 @@ The key's randomart image is:
 
 # How to setup and tune amount of ILS for a simulated dataset using Simphy
 
+# Introductory papers and books
