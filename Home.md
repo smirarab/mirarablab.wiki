@@ -5,9 +5,30 @@ Welcome to the mirarablab wiki! We will describe the useful tools and scripts th
 There are plenty of bash commands that we use to summarize results, and do many other stuff. These are handy tools. The main useful commands that might want to look and become comfortable with to use are:
 
 ## Sed
+sed (stream editor) is a Unix utility that parses and transforms text, using a simple, compact programming language. 
+
 ## Grep
+grep is a command-line utility for searching plain-text data sets for lines matching a regular expression.
 ## Awk
+Awk is a programming language designed for text processing and typically used as a data extraction and reporting tool.
 ## Xargs
+## Screen
+
+* Some useful Bash commands. Screen is a terminal multiplexer. 
+
+** To multiplex several virtual consoles.
+** Access multiple separate login sessions inside a single terminal window
+* You would detach and reattach from and to a screen terminal.
+
+* Screen is often used when a network connection to the terminal is unreliable
+** A dropped network connection typically terminates all programs the user was running (child processes of the login session), due to the session ending and sending a "hangup" signal (SIGHUP) to all the child processes.
+** We only get detached from the terminal– so applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.
+** Some useful Bash commands•We only get detached from the terminal– so applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.•To make screen look like actual terminal(look at thislink), add the following line in your .bashrc/.bash_profile
+
+~~~
+export TERM=xterm
+~~~
+
 ## Head/Tail
 ## Echo
 ## While and For loop
@@ -31,10 +52,9 @@ There are plenty of bash commands that we use to summarize results, and do many 
 ## ssh
 ## generating large random numbers: 
 rand=$(perl -e 'print int(rand(2**32-1))'); 
+## Regular expressions
 
-
-
-The other useful thing to look into are regular expressions, that we use a lot with these tools. 
+Regular Expressions: a regular expression is a sequence of characters that define a search pattern, mainly for use in string matching, i.e. "find and replace"-like operations.
 
 # Dendropy python package
  
