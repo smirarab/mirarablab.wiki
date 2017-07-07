@@ -16,24 +16,26 @@ Awk is a programming language designed for text processing and typically used as
 
 * Some useful Bash commands. Screen is a terminal multiplexer. 
 
-** To multiplex several virtual consoles.
++ To multiplex several virtual consoles.
 
-** Access multiple separate login sessions inside a single terminal window
++ Access multiple separate login sessions inside a single terminal window
 
 * You would detach and reattach from and to a screen terminal.
 
 * Screen is often used when a network connection to the terminal is unreliable
 
-** A dropped network connection typically terminates all programs the user was running (child processes of the login session), due to the session ending and sending a "hangup" signal (SIGHUP) to all the child processes.
++ A dropped network connection typically terminates all programs the user was running (child processes of the login session), due to the session ending and sending a "hangup" signal (SIGHUP) to all the child processes.
 
-** We only get detached from the terminal– so applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.
++ We only get detached from the terminal– so applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.
 
-** Some useful Bash commands•We only get detached from the terminal– so applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.•To make screen look like actual terminal(look at thislink), add the following line in your .bashrc/.bash_profile
++ Some useful Bash commands•We only get detached from the terminal– so applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.•To make screen look like actual terminal(look at thislink), add the following line in your .bashrc/.bash_profile
 
 ~~~
 export TERM=xterm
 ~~~
 
+## Pushd/popd
+pushd and popd are commands used to work with the command line directory stack
 ## Head/Tail
 ## Echo
 ## While and For loop
@@ -134,24 +136,27 @@ yqd ‹user=<username> to see why the job is waiting. If you want to check
 who is using the queue at any point, you can simply grep for your home
 queue name with
 
+~~~
 qstat |grep home-mirarab
+~~~
 
 ### Example:
 
+~~~
 yqd --user=chaos
 8619219 (chaos home-mirarab 1x16 [] 17:08:20): 0 nodes unreserved
 8619220 (chaos home-mirarab 1x16 [] 17:07:18): 0 nodes unreserved
 8628177[100] (chaos condo 1x1 [] 0:32:58): unable to diagnose reason for continued queueing
 8628177[101] (chaos condo 1x1 [] 0:32:58): unable to diagnose reason for continued queueing
 8628177[102] (chaos condo 1x1 [] 0:32:58): unable to diagnose reason for continued queueing
-
+~~~
 
 ### lsjobs
 To use the hotel, pdafm, and gpu-hotel nodes, you would submit a job via qsub with "-q hotel", "-q pdafm", or "-q gpu-hotel", respectively. 
 
 To check the status for each set of nodes, we could use the command "lsjobs" script, which is accessible to users, so you can survey node availability before deciding which queue will most likely get you the fastest response.
  
-### Example
+~~~
 [root@tscc-login1 ~]# lsjobs --property=hotel-node | grep FREE
 tscc-0-27: 4712549/serein/hotelx4 4712724[119]/jus022/hotelx2 4712724[125]/jus022/hotelx2 4712724[126]/jus022/hotelx2 FREEx6
 tscc-0-32: 4682258/esticca/hotelx1 4682272/esticca/hotelx1 4712414/pedge/hotelx2 4712432/pedge/hotelx2 4712528/serein/hotelx4 4712724[115]/jus022/hotelx2 4712724[118]/jus022/hotelx2 4712794/cipres_test/hotelx1 FREEx1
@@ -165,15 +170,16 @@ tscc-4-1: FREEx32
 tscc-gpu-5-8: FREEx12
 tscc-gpu-7-7: FREEx12
 tscc-gpu-7-8: FREEx12
+~~~
 ### timeleft
 
 Another script, "timeleft", will tell you how much time remains on a job's requested walltime--an upper limit to the amount of time that it will continue to occupy a node.
 
-### Example
+~~~
 [root@tscc-login1 ~]# timeleft tscc-3-[01]
 35:09:28 4710623 tscc-3-0
 45:34:08 4712658 tscc-3-1
-
+~~~
 
 ## Rscript
 
@@ -185,14 +191,17 @@ Another script, "timeleft", will tell you how much time remains on a job's reque
 # Setup accounts for new users in CALAB:
 This is only useful for the admin of the CALAB who has the root access to CALAB servers. To add accounts, use the following command:
 
+~~~
 sudo useradd -b /calab_data/mirarab/home/ -m -g GID_NUMBER -c "FIRST LAST" -s /bin/bash -u UID_NUMBER USERNAME
+~~~
 
 Where where GID_NUMBER is the appropriate value (e.g. group mirabab is 2000)
 UID_NUMBER is in the appropriate range (e.g. users in mirabab would be in the 2000 - 2999 range)
 
 To associate the user with the proper research group. Slurm sets things up like this for accounting purposes. 
-
+~~~
 sudo sacctmgr add user USERNAME Account=GROUP_ACCT
+~~~
 
 where GROUP_ACCT is: miragrp
 
@@ -209,22 +218,23 @@ There are two files in root's homedir - node_passwd and node_shadow (~root/node_
 
 2) Use a simple for loop to distribute the files to the nodes:
 
+~~~
 for i in `sudo cat ~root/.rhosts`; do 
      sudo scp ~root/node_passwd $i:/etc/passwd; 
      sudo scp ~root/node_shadow $i:/etc/shadow; 
 done
-
+~~~
 This will update the nodes. However, to make it persistent on reboots:
 
 3) Mount the VNFS
-
+~~~
 sudo perceus vnfs mount ubuntu_trusty_stateless_calab
-
+~~~
 4) Copy the files to the VNFS
-
+~~~
 sudo cp -p ~root/node_passwd /mnt/ubuntu_trusty_stateless_calab/etc/passwd
 sudo cp -p ~root/node_shadow /mnt/ubuntu_trusty_stateless_calab/etc/shadow
-
+~~~
 5) Repackage the VNFS
 
 sudo perceus vnfs umount ubuntu_trusty_stateless_calab
@@ -245,8 +255,7 @@ But the general information would be to use "ssk-keygen" command.
 
 ## ssh-keygen
 
-## Example
-
+~~~
 ssh-keygen -t rsa
 Generating public/private rsa key pair.
 Enter file in which to save the key (/home/demo/.ssh/id_rsa): 
@@ -268,7 +277,7 @@ The key's randomart image is:
 |           . o   |
 |                 |
 +-----------------+
-
+~~~
 
 # Simulated and Biological Datasets
 
