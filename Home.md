@@ -38,6 +38,7 @@ export TERM=xterm
 pushd and popd are commands used to work with the command line directory stack
 ## Head/Tail
 ## Echo
+## Git
 ## While and For loop
 ## If statements
 ## tar/untar
@@ -309,3 +310,10 @@ The key's randomart image is:
 # How to setup and tune amount of ILS for a simulated dataset using Simphy
 
 # Introductory papers and books
+
+# Tools for writing papers
+
+## Mendeley
+## Latex
+### Overleaf 
+## InkScape
