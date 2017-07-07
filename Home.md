@@ -57,6 +57,7 @@ pushd and popd are commands used to work with the command line directory stack
 ## chmod
 ## scp
 ## ssh
+## ln
 ## generating large random numbers: 
 ~~~
 rand=$(perl -e 'print int(rand(2**32-1))'); 
