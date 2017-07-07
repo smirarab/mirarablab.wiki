@@ -12,6 +12,22 @@ They provided examples and tutorial that you would use.
 
 
 
-TSCC: 
+#TSCC: 
 
-Useful commands:
+##Useful commands:
+
+
+yqd ‹user=<username> to see why the job is waiting. If you want to check
+who is using the queue at any point, you can simply grep for your home
+queue name with
+
+qstat |grep home-mirarab
+
+###example:
+
+yqd --user=chaos
+8619219 (chaos home-mirarab 1x16 [] 17:08:20): 0 nodes unreserved
+8619220 (chaos home-mirarab 1x16 [] 17:07:18): 0 nodes unreserved
+8628177[100] (chaos condo 1x1 [] 0:32:58): unable to diagnose reason for continued queueing
+8628177[101] (chaos condo 1x1 [] 0:32:58): unable to diagnose reason for continued queueing
+8628177[102] (chaos condo 1x1 [] 0:32:58): unable to diagnose reason for continued queueing
