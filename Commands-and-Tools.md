@@ -119,8 +119,13 @@ nw_reroot treefile taxon
 
 ### Contracting low support branches
 
+
+Let's say that you want to contract the branches with bootstrap support below or equal to a threshold (e.g. 5%). In this case you would use this:
+ 
 ~~~
+nw_ed treefile 'i & (b<=5)' o;
 ~~~
+
 
 ### Displaying the tree
 
