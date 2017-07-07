@@ -12,9 +12,9 @@ They provided examples and tutorial that you would use.
 
 
 
-#TSCC: 
+# TSCC: 
 
-##Useful commands:
+## Useful commands:
 
 
 yqd ‹user=<username> to see why the job is waiting. If you want to check
@@ -23,7 +23,7 @@ queue name with
 
 qstat |grep home-mirarab
 
-###example:
+### example:
 
 yqd --user=chaos
 8619219 (chaos home-mirarab 1x16 [] 17:08:20): 0 nodes unreserved
