@@ -6,4 +6,3 @@ In these wiki pages you would find useful information regarding
 * [Datasets](https://github.com/esayyari/mirarablab/wiki/Datasets) that we use in our analyeses
 * Detailed description of [resources](https://github.com/esayyari/mirarablab/wiki/Computations-resources) available to users.
 
-
