@@ -147,7 +147,26 @@ If you want information to be written in horizontal format use this instead
 nw_stats -fl treefile
 ~~~
 
-### 
+### Getting the topology
+
+~~~
+nw_topology treefile
+~~~
+
+### Getting leaf lables
+~~~
+nw_labels -I treefile
+~~~
+
+### Drawing bootstrap supports
+
+In order to draw bootstrap supports on a references trees, having bootstrapped trees using newick utilities, you need to first reroot both bootstrapped trees and reference tree from the same place. Then you need to use nw_support.
+
+~~~
+nw_reroot referencetree taxon > referencetree.rerooted
+nw_reroot bootstraptrees taxon > bootstraptrees.rerooted
+nw_support referencetree.rerooted bootstraptrees.rerooted > referencetree.rerooted.final
+~~~
 
 
 
