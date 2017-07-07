@@ -1,16 +1,16 @@
 # Bash command-line utilities
 
-There are plenty of bash commands that we use to summarize results, and do many other stuff. These are handy tools. The main useful commands that might want to look and become comfortable with to use are:
+There are plenty of bash commands that we use to summarize results and do many other things. These are handy tools. The main useful commands that might want to look and become comfortable with to use are listed below
 
-## Sed
+### Sed
 sed (stream editor) is a Unix utility that parses and transforms text, using a simple, compact programming language. 
 
-## Grep
+#### Grep
 grep is a command-line utility for searching plain-text data sets for lines matching a regular expression.
-## Awk
+#### Awk
 Awk is a programming language designed for text processing and typically used as a data extraction and reporting tool.
-## Xargs
-## Screen
+#### Xargs
+#### Screen
 
 * Some useful Bash commands. Screen is a terminal multiplexer. 
 
@@ -32,36 +32,35 @@ Awk is a programming language designed for text processing and typically used as
 export TERM=xterm
 ~~~
 
-## Pushd/popd
+#### Pushd/popd
 pushd and popd are commands used to work with the command line directory stack
-## Head/Tail
-## Echo
-## Git
-## While and For loop
-## If statements
-## tar/untar
-## find
-## test
-## basename/dirname
-## hostname
-## Printf
-## \`command\`
-## $(command)
-## Pipe (|)
-## cat/less/echo
-## paste
-## join
-## cut
-## tr
-## chmod
-## scp
-## ssh
-## ln
-## generating large random numbers: 
+#### Head/Tail
+
+####  While, For loop, If statements, test
+#### tar/untar
+#### find
+#### basename/dirname
+#### hostname
+#### printf
+#### Bash basics, such as:
+* \`command\`
+* $(command)
+* Pipe (|)
+* cat/less/echo
+* ln
+#### paste
+#### join
+#### cut
+#### tr
+#### chmod
+#### scp, and ssh
+
+#### generating large random numbers: 
 ~~~
 rand=$(perl -e 'print int(rand(2**32-1))'); 
 ~~~
-## Regular expressions
+
+#### Regular expressions
 
 Regular Expressions: a regular expression is a sequence of characters that define a search pattern, mainly for use in string matching, i.e. "find and replace"-like operations.
 
