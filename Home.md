@@ -1,4 +1,6 @@
-Welcome to the mirarablab wiki! We will describe the useful tools and scripts that we frequently use to run our experiments on available clusters.
+Welcome to the mirarablab wiki! 
+
+In these wiki pages you would find useful information regarding the background knowledge and books required to work in this lab, useful tools, and scripts that we frequently use to run our experiments on available clusters, and detailed description of resources available to users.
 
 
 
