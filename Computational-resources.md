@@ -62,11 +62,15 @@ Another script, "timeleft", will tell you how much time remains on a job's reque
 ~~~
 ### gbalance/gstatement
 
-To show amounts of resources available on TSCC you would use the command gbalance or gstatement commands to check usage.
+To show amounts of resources available on TSCC you would use the command gbalance or gstatement commands to check usage. gstatement provides more detailed information regarding the cluster resources usage.
 
 
 ~~~
 gbalance -p mirarab-group
+Id  Name          Amount Reserved Balance CreditLimit Available
+--- ------------- ------ -------- ------- ----------- ---------
+533 mirarab-group 160165        0  160165           0    160165
+gstatement -p mirarab-group
 ~~~
 
 ## Rscript
