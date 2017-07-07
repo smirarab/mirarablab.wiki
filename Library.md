@@ -13,3 +13,5 @@
 ## Common statistical distributions
 ## Important Algorithms
 ## Useful Mathematical Formulas
+
+## Courses
