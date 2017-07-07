@@ -60,6 +60,13 @@ Another script, "timeleft", will tell you how much time remains on a job's reque
 35:09:28 4710623 tscc-3-0
 45:34:08 4712658 tscc-3-1
 ~~~
+### gbalance
+
+To show amounts of resources available on TSCC you would use the command
+
+~~~
+gbalance -p mirarab-group
+~~~
 
 ## Rscript
 
