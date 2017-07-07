@@ -17,12 +17,17 @@ Awk is a programming language designed for text processing and typically used as
 * Some useful Bash commands. Screen is a terminal multiplexer. 
 
 ** To multiplex several virtual consoles.
+
 ** Access multiple separate login sessions inside a single terminal window
+
 * You would detach and reattach from and to a screen terminal.
 
 * Screen is often used when a network connection to the terminal is unreliable
+
 ** A dropped network connection typically terminates all programs the user was running (child processes of the login session), due to the session ending and sending a "hangup" signal (SIGHUP) to all the child processes.
+
 ** We only get detached from the terminal– so applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.
+
 ** Some useful Bash commands•We only get detached from the terminal– so applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.•To make screen look like actual terminal(look at thislink), add the following line in your .bashrc/.bash_profile
 
 ~~~
