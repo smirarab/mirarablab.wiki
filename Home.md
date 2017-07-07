@@ -46,7 +46,7 @@ pushd and popd are commands used to work with the command line directory stack
 ## basename/dirname
 ## hostname
 ## Printf
-## `command`
+## ``command``
 ## $(command)
 ## Pipe (|)
 ## cat/less/echo
