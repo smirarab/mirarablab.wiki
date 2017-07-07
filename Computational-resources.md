@@ -70,9 +70,69 @@ gbalance -p mirarab-group
 Id  Name          Amount Reserved Balance CreditLimit Available
 --- ------------- ------ -------- ------- ----------- ---------
 533 mirarab-group 160165        0  160165           0    160165
-gstatement -p mirarab-group
 ~~~
 
+~~~
+gstatement -p mirarab-group
+################################################################################
+#
+# Statement for project mirarab-group
+# Includes account 533 (mirarab-group)
+# Generated on Fri Jul  7 16:24:04 2017.
+# Reporting account activity from -infinity to now.
+#
+################################################################################
+
+Beginning Balance:                    0
+------------------ --------------------
+Total Credits:                   816149
+Total Debits:                   -655984
+------------------ --------------------
+Ending Balance:                  160165
+
+############################### Credit Detail ##################################
+Object  Action  JobId   Amount Time
+------- ------- ------- ------ -------------------
+Account Deposit         407865 2015-10-20 13:34:20
+Job     Refund               1 2016-10-14 12:14:48
+Job     Refund               1 2016-10-14 12:15:11
+Job     Refund               1 2016-10-14 12:15:35
+Job     Refund               1 2016-10-14 12:15:59
+Job     Refund               1 2016-10-14 12:16:22
+Job     Refund               1 2016-10-14 12:16:45
+Job     Refund               1 2016-10-14 12:17:07
+Job     Refund               1 2016-10-14 12:17:30
+Job     Refund               1 2016-10-14 12:17:53
+Job     Refund               1 2016-10-14 12:18:16
+Job     Refund               1 2016-10-14 12:18:39
+Job     Refund               1 2016-10-14 12:19:01
+Account Deposit         407865 2016-11-21 08:11:43
+Job     Refund  7521153    384 2017-01-24 14:05:27
+Job     Refund              23 2017-07-01 12:38:01
+
+############################### Debit Detail ###################################
+
+Object  Action   JobId         Project       User     Machine Amount  Time
+------- -------- ------------- ------------- -------- ------- ------- -------------------
+Job     Charge   3820815       mirarab-group esayyari TSCC         -1 2015-12-01 20:18:35
+Job     Charge   3820823       mirarab-group esayyari TSCC         -1 2015-12-01 20:30:18
+Job     Charge   3820825       mirarab-group esayyari TSCC         -1 2015-12-01 20:36:32
+Job     Charge   3820827       mirarab-group esayyari TSCC         -1 2015-12-01 20:41:11
+Job     Charge   3822304       mirarab-group esayyari TSCC         -1 2015-12-02 05:06:10
+Job     Charge   3822442       mirarab-group esayyari TSCC         -1 2015-12-03 05:00:22
+Job     Charge   3861688       mirarab-group esayyari TSCC         -1 2015-12-08 19:20:27
+Job     Charge   3861691       mirarab-group esayyari TSCC         -2 2015-12-08 19:24:12
+Job     Charge   3861730       mirarab-group esayyari TSCC        -22 2015-12-08 21:06:48
+Job     Charge   3861745       mirarab-group esayyari TSCC         -2 2015-12-08 21:20:17
+Job     Charge   3861747       mirarab-group esayyari TSCC         -3 2015-12-08 21:31:02
+Job     Charge   3861750       mirarab-group esayyari TSCC        -15 2015-12-08 21:48:39
+Job     Charge   3861759       mirarab-group esayyari TSCC         -9 2015-12-08 22:03:19
+Job     Charge   3861803       mirarab-group esayyari TSCC         -3 2015-12-08 22:25:16
+Job     Charge   3861818       mirarab-group esayyari TSCC        -15 2015-12-08 22:51:15
+Job     Charge   3862281       mirarab-group esayyari TSCC         -2 2015-12-08 23:04:05
+Job     Charge   3862282       mirarab-group esayyari TSCC        -14 2015-12-08 23:18:23
+############################### End of Report ##################################
+~~~
 ## Rscript
 
 ### ggplot2
