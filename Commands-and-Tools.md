@@ -98,11 +98,53 @@ Regular Expressions: a regular expression is a sequence of characters that defin
 
 ## Newick Utility
 
-*The newick utility is another set of useful commands that we frequently use for many purposes like rerooting, displaying, getting leafsets, computing branch lengths, editing trees, contracting low branches, collapsing trees into clades, et. You would download the latest version [here](http://cegg.unige.ch/newick_utils).
-
-	
+The newick utility is another set of useful commands that we frequently use for many purposes like rerooting, displaying, getting leafsets, computing branch lengths, editing trees, contracting low branches, collapsing trees into clades, et. You would download the latest version [here](http://cegg.unige.ch/newick_utils).
 
 They provided examples and tutorial that you would use.
+
+## Examples
+Here we provide a set of applications of newick utility:
+
+### Derroting
+
+~~~
+nw_reroot -d treefile
+~~~
+
+### Rerooting
+
+~~~
+nw_reroot treefile taxon
+~~~
+
+### Contracting low support branches
+
+~~~
+~~~
+
+### Displaying the tree
+
+~~~
+nw_display treefile
+~~~
+
+### Information regarding the tree 
+
+To see number of edges, and polytomies in a tree you would use the command
+
+~~~
+nw_stats treefile
+~~~
+
+If you want information to be written in horizontal format use this instead
+
+~~~
+nw_stats -fl treefile
+~~~
+
+### 
+
+
 
 ## Global repository
  
