@@ -7,11 +7,32 @@ There are plenty of bash commands that we use to summarize results, and do many 
 ## Sed
 ## Grep
 ## Awk
+## Xargs
 ## Head/Tail
 ## Echo
 ## While and For loop
 ## If statements
 ## tar/untar
+## find
+## test
+## basename/dirname
+## hostname
+## Printf
+## `command`
+## $(command)
+## Pipe (|)
+## cat/less/echo
+## paste
+## join
+## cut
+## tr
+## chmod
+## scp
+## ssh
+## generating large random numbers: 
+rand=$(perl -e 'print int(rand(2**32-1))'); 
+
+
 
 The other useful thing to look into are regular expressions, that we use a lot with these tools. 
 
@@ -249,5 +270,4 @@ The key's randomart image is:
 ### Multiind 
 
 # How to setup and tune amount of ILS for a simulated dataset using Simphy
-
 
