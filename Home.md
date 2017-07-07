@@ -58,7 +58,9 @@ pushd and popd are commands used to work with the command line directory stack
 ## scp
 ## ssh
 ## generating large random numbers: 
+~~~
 rand=$(perl -e 'print int(rand(2**32-1))'); 
+~~~
 ## Regular expressions
 
 Regular Expressions: a regular expression is a sequence of characters that define a search pattern, mainly for use in string matching, i.e. "find and replace"-like operations.
