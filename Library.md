@@ -14,7 +14,7 @@ and this other [list](http://eceweb.ucsd.edu/~smirarab/2017/03/26/programming.ht
 
 ### Phylogenetics
 * This [textbook](http://tandy.cs.illinois.edu/textbook.pdf) from my former advisor, [Tandy Warnow](http://tandy.cs.illinois.edu/)
-* First and second chapters from dissertation available at [UT library](https://repositories.lib.utexas.edu/bitstream/handle/2152/31377/MIRARABBAYGI-DISSERTATION-2015.pdf). Also have a quick look at the reminder of the dissertation; should
+* First and second chapters from dissertation available at [UT library](https://repositories.lib.utexas.edu/bitstream/handle/2152/31377/MIRARABBAYGI-DISSERTATION-2015.pdf). Also have a quick look at the remainder of the dissertation; should
 give you an idea. 
 * Inferring Phylogenies, by Felsenstein
 
