@@ -284,8 +284,13 @@ You might find [``plyr``](http://seananderson.ca/2013/12/01/plyr.html), ``scales
 + [rnorm](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Normal.html), [runif](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Uniform.html), [rlnorm](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Lognormal.html), [rgamma](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/GammaDist.html), [rbinom](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Binomial.html), [rmultinom](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Multinom.html), [rexp](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Exponential.html), [rgeom](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Geometric.html), and [rbeta](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Beta.html). For log-uniform distribution you need another package [KScorrect](https://rdrr.io/cran/KScorrect/). The function for log-uniform in this package is [rlunif](https://rdrr.io/cran/KScorrect/man/dlunif.html).
 
 # Tools for writing papers
+## LaTex
+For generating manuscripts we use LaTex, which is a document preparation system for high-quality typesetting. For more information you would take a look at [here](https://www.latex-project.org/about/). Here is a good tutorial for [LaTex](https://www.overleaf.com/latex/learn/free-online-introduction-to-latex-part-1)
 
-## Mendeley
-## Latex
 ### Overleaf 
+[Overleaf](https://www.overleaf.com) is an online LaTeX and Rich Text collaborative writing and publishing tool, where multiple users can edit and work on a manuscript at the same time. We use Overleaf to write the papers.
+
+## [Mendeley](https://www.mendeley.com/)
+Mendeley is a combination of a desktop application and a website, which we use manage, share and discover both content and contacts in research. You would download it [here](https://www.mendeley.com/downloads).
 ## InkScape
+[Inkscape](https://inkscape.org/en/) is a professional quality vector graphics software, that we use it sometimes to generate more meaningful figures for the papers. Inkscape runs on Linux, Mac OS X and Windows. 
