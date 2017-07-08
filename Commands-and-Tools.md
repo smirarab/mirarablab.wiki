@@ -215,7 +215,29 @@ ggplot2 figures are generally nicer than most of the other tool figures. Main co
 * shape (of points)
 * linetype
 * size
- 
+
+Then we add geometry and other options to these. The geometries that we mostly use are:
+
+* [stat_summary](http://ggplot2.tidyverse.org/reference/stat_summary.html)
+* [geom_point](http://ggplot2.tidyverse.org/reference/geom_point.html)
+* [geom_line](http://ggplot2.tidyverse.org/reference/geom_path.html)
+* [geom_boxplot](http://ggplot2.tidyverse.org/reference/geom_boxplot.html)
+* [geom_density](http://ggplot2.tidyverse.org/reference/geom_density.html)
+* [geom_bar](http://ggplot2.tidyverse.org/reference/geom_bar.html)
+* [geom_violin](http://ggplot2.tidyverse.org/reference/geom_violin.html)
+
+Then we add other options and settings using these:
+* [theme](http://ggplot2.tidyverse.org/reference/theme.html)
+* [other ggthemes](http://ggplot2.tidyverse.org/reference/ggtheme.html)
+
+For coloring we use these
+* [colorbrewer](http://colorbrewer2.org)
+* [scale_brewer](http://ggplot2.tidyverse.org/reference/scale_brewer.html)
+* [scale_linetype](http://ggplot2.tidyverse.org/reference/scale_linetype.html)
+* [scale_shape](http://ggplot2.tidyverse.org/reference/scale_shape.html)
+
+You would find examples at the given links or at this [tutorial](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html).
+
 ## reshape2 and reshape
 A very important tool inside reshape2 are `dcast` and `melt`. 
 
