@@ -275,8 +275,13 @@ df
 # 4 4 d
 ~~~
 
-## plyr
-## scales
+## Other important packages 
+You might find [``plyr``](http://seananderson.ca/2013/12/01/plyr.html), ``scales`` packages useful. Also, you might find these functions inside R useful as well. For latex package you might want to use [``Hmisc``](https://www.rdocumentation.org/packages/Hmisc/versions/4.0-3)
+
+* quantile
+* summary
+* [Generating random numbers](http://www.cookbook-r.com/Numbers/Generating_random_numbers/)
++ [rnorm](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Normal.html), [runif](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Uniform.html), [rlnorm](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Lognormal.html), [rgamma](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/GammaDist.html), [rbinom](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Binomial.html), [rmultinom](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Multinom.html), [rexp](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Exponential.html), [rgeom](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Geometric.html), and [rbeta](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Beta.html). For log-uniform distribution you need another package [KScorrect](https://rdrr.io/cran/KScorrect/). The function for log-uniform in this package is [rlunif](https://rdrr.io/cran/KScorrect/man/dlunif.html).
 
 # Tools for writing papers
 
