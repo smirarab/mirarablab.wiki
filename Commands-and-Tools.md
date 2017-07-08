@@ -199,12 +199,14 @@ The most frequent data structure that we use in R is [data frame](http://www.r-t
 Please install R for your own use on your machine. Rstudio is a really good editor 
 Reading a csv file where the separator is space instead of comma. In this file we don't have any header for the columns, and R automatically assigns names to columns with the format V1, V2, etc. 
 
+~~~r
 d <-read.csv("file.csv",sep=" ",header=F)
+~~~
 
 If the file has headers use it in this way
-
+~~~r
 d<-read.csv("file.csv",sep=" ",header=T)
-
+~~~
 
 ## ggplot2
 ggplot2 figures are generally nicer than most of the other tool figures. Main command that we use for generating figures are either `ggplot()` or `qplot()`. Then we add more options to them. Here is a good tutorial for [ggplot2](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html). In ggplot2 we use Aesthetic Mapping and means  "something you can see". Examples include: 
