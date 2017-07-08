@@ -28,7 +28,7 @@ Awk is a programming language designed for text processing and typically used as
 
 + Some useful Bash commands•We only get detached from the terminal– so applications don't even know the terminal has detached, and allows the user to reattach the session later and continue working from where they left off.•To make screen look like actual terminal(look at thislink), add the following line in your .bashrc/.bash_profile
 
-~~~
+~~~bash
 export TERM=xterm
 ~~~
 
@@ -56,7 +56,7 @@ pushd and popd are commands used to work with the command line directory stack
 #### scp, and ssh
 
 #### generating large random numbers: 
-~~~
+~~~bash
 rand=$(perl -e 'print int(rand(2**32-1))'); 
 ~~~
 
@@ -107,13 +107,13 @@ Here we provide a set of applications of newick utility:
 
 ### Derroting
 
-~~~
+~~~bash
 nw_reroot -d treefile
 ~~~
 
 ### Rerooting
 
-~~~
+~~~bash
 nw_reroot treefile taxon
 ~~~
 
@@ -122,14 +122,14 @@ nw_reroot treefile taxon
 
 Let's say that you want to contract the branches with bootstrap support below or equal to a threshold (e.g. 5%). In this case you would use this:
  
-~~~
+~~~bash
 nw_ed treefile 'i & (b<=5)' o;
 ~~~
 
 
 ### Displaying the tree
 
-~~~
+~~~bash
 nw_display treefile
 ~~~
 
@@ -137,24 +137,24 @@ nw_display treefile
 
 To see number of edges, and polytomies in a tree you would use the command
 
-~~~
+~~~bash
 nw_stats treefile
 ~~~
 
 If you want information to be written in horizontal format use this instead
 
-~~~
+~~~bash
 nw_stats -fl treefile
 ~~~
 
 ### Getting the topology
 
-~~~
+~~~bash
 nw_topology treefile
 ~~~
 
 ### Getting leaf lables
-~~~
+~~~bash
 nw_labels -I treefile
 ~~~
 
@@ -162,7 +162,7 @@ nw_labels -I treefile
 
 In order to draw bootstrap supports on a references trees, having bootstrapped trees using newick utilities, you need to first reroot both bootstrapped trees and reference tree from the same place. Then you need to use nw_support.
 
-~~~
+~~~bash
 nw_reroot referencetree taxon > referencetree.rerooted
 nw_reroot bootstraptrees taxon > bootstraptrees.rerooted
 nw_support referencetree.rerooted bootstraptrees.rerooted > referencetree.rerooted.final
