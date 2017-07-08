@@ -295,7 +295,7 @@ For generating manuscripts we use LaTex, which is a document preparation system 
 
 Mendeley has a [web importer](https://www.mendeley.com/reference-management/web-importer) which could be used to import and add papers to the desktop software.
 
-Finally, you would link your Mendeley with Overleaf so they automatically get synced and your new papers, get added to the manuscript. You would find more information [here](https://www.overleaf.com/blog/184-mendeley-integration-is-here-import-your-mendeley-reference-library-into-overleaf) 
+Finally, you would link your Mendeley with Overleaf so they automatically get synced and your new papers, get added to the manuscript. You would find more information [here](https://www.overleaf.com/blog/184-mendeley-integration-is-here-import-your-mendeley-reference-library-into-overleaf).
  
 ## InkScape
 [Inkscape](https://inkscape.org/en/) is a professional quality vector graphics software, that we use it sometimes to generate more meaningful figures for the papers. Inkscape runs on Linux, Mac OS X and Windows. 
