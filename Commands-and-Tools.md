@@ -291,6 +291,11 @@ For generating manuscripts we use LaTex, which is a document preparation system 
 [Overleaf](https://www.overleaf.com) is an online LaTeX and Rich Text collaborative writing and publishing tool, where multiple users can edit and work on a manuscript at the same time. We use Overleaf to write the papers.
 
 ## Mendeley
-[Mendeley](https://www.mendeley.com/) is a combination of a desktop application and a website, which we use manage, share and discover both content and contacts in research. You would download it [here](https://www.mendeley.com/downloads).
+[Mendeley](https://www.mendeley.com/) is a combination of a desktop application and a website, which we use manage, share and discover both content and contacts in research. You would download it [here](https://www.mendeley.com/downloads). 
+
+Mendeley has a [web importer](https://www.mendeley.com/reference-management/web-importer) which could be used to import and add papers to the desktop software.
+
+Finally, you would link your Mendeley with Overleaf so they automatically get synced and your new papers, get added to the manuscript. You would find more information [here](https://www.overleaf.com/blog/184-mendeley-integration-is-here-import-your-mendeley-reference-library-into-overleaf) 
+ 
 ## InkScape
 [Inkscape](https://inkscape.org/en/) is a professional quality vector graphics software, that we use it sometimes to generate more meaningful figures for the papers. Inkscape runs on Linux, Mac OS X and Windows. 
