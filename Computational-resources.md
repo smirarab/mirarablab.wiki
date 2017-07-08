@@ -36,7 +36,7 @@ To use the hotel, pdafm, and gpu-hotel nodes, you would submit a job via qsub wi
 
 To check the status for each set of nodes, we could use the command "lsjobs" script, which is accessible to users, so you can survey node availability before deciding which queue will most likely get you the fastest response.
  
-~~~
+~~~bash
 [esayyari@tscc-login2 ~] lsjobs --property=hotel-node | grep FREE
 tscc-0-27: 4712549/serein/hotelx4 4712724[119]/jus022/hotelx2 4712724[125]/jus022/hotelx2 4712724[126]/jus022/hotelx2 FREEx6
 tscc-0-32: 4682258/esticca/hotelx1 4682272/esticca/hotelx1 4712414/pedge/hotelx2 4712432/pedge/hotelx2 4712528/serein/hotelx4 4712724[115]/jus022/hotelx2 4712724[118]/jus022/hotelx2 4712794/cipres_test/hotelx1 FREEx1
@@ -55,7 +55,7 @@ tscc-gpu-7-8: FREEx12
 
 Another script, "timeleft", will tell you how much time remains on a job's requested walltime--an upper limit to the amount of time that it will continue to occupy a node.
 
-~~~
+~~~bash
 [esayyari@tscc-login2 ~] timeleft tscc-3-[01]
 35:09:28 4710623 tscc-3-0
 45:34:08 4712658 tscc-3-1
@@ -65,7 +65,7 @@ Another script, "timeleft", will tell you how much time remains on a job's reque
 To show amounts of resources available on TSCC you would use the command gbalance or gstatement commands to check usage. gstatement provides more detailed information regarding the cluster resources usage.
 
 
-~~~
+~~~bash
 [esayyari@tscc-login2 ~] gbalance -p mirarab-group
 
 Id  Name          Amount Reserved Balance CreditLimit Available
@@ -73,7 +73,7 @@ Id  Name          Amount Reserved Balance CreditLimit Available
 533 mirarab-group 160165        0  160165           0    160165
 ~~~
 
-~~~
+~~~bash
 [esayyari@tscc-login2 ~] gstatement -p mirarab-group
 
 ################################################################################
@@ -116,7 +116,7 @@ Job     Charge   3822304       mirarab-group esayyari TSCC         -1 2015-12-02
 # Setup accounts for new users in CALAB:
 This is only useful for the admin of the CALAB who has the root access to CALAB servers. To add accounts, use the following command:
 
-~~~
+~~~bash
 sudo useradd -b /calab_data/mirarab/home/ -m -g GID_NUMBER -c "FIRST LAST" -s /bin/bash -u UID_NUMBER USERNAME
 ~~~
 
@@ -124,7 +124,7 @@ Where where GID_NUMBER is the appropriate value (e.g. group mirabab is 2000)
 UID_NUMBER is in the appropriate range (e.g. users in mirabab would be in the 2000 - 2999 range)
 
 To associate the user with the proper research group. Slurm sets things up like this for accounting purposes. 
-~~~
+~~~bash
 sudo sacctmgr add user USERNAME Account=GROUP_ACCT
 ~~~
 
@@ -143,20 +143,20 @@ There are two files in root's homedir - node_passwd and node_shadow (~root/node_
 
 2) Use a simple for loop to distribute the files to the nodes:
 
-~~~
+~~~bash
 for i in `sudo cat ~root/.rhosts`; do 
      sudo scp ~root/node_passwd $i:/etc/passwd; 
      sudo scp ~root/node_shadow $i:/etc/shadow; 
 done
-~~~
+~~~bash
 This will update the nodes. However, to make it persistent on reboots:
 
 3) Mount the VNFS
-~~~
+~~~bash
 sudo perceus vnfs mount ubuntu_trusty_stateless_calab
 ~~~
 4) Copy the files to the VNFS
-~~~
+~~~bash
 sudo cp -p ~root/node_passwd /mnt/ubuntu_trusty_stateless_calab/etc/passwd
 sudo cp -p ~root/node_shadow /mnt/ubuntu_trusty_stateless_calab/etc/shadow
 ~~~
@@ -180,7 +180,7 @@ But the general information would be to use "ssk-keygen" command.
 
 ## ssh-keygen
 
-~~~
+~~~bash
 ssh-keygen -t rsa
 Generating public/private rsa key pair.
 Enter file in which to save the key (/home/demo/.ssh/id_rsa): 
