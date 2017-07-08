@@ -207,7 +207,7 @@ d<-read.csv("file.csv",sep=" ",header=T)
 
 
 ## ggplot2
-ggplot2 figures are generally nicer than most of the other tool figures. Main command that we use for generating figures are either `ggplot()` or `qplot()`. Then we add more options to them. Here is a good tutorial for [ggplot2] (http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html). In ggplot2 we use Aesthetic Mapping and means  "something you can see". Examples include: 
+ggplot2 figures are generally nicer than most of the other tool figures. Main command that we use for generating figures are either `ggplot()` or `qplot()`. Then we add more options to them. Here is a good tutorial for [ggplot2](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html). In ggplot2 we use Aesthetic Mapping and means  "something you can see". Examples include: 
 
 * position (i.e., on the x and y axes)
 * color ("outside" color)
