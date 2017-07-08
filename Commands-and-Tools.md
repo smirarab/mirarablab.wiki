@@ -126,7 +126,7 @@ They provided examples and tutorial that you would use.
 ### Examples
 Here we provide a set of applications of newick utility:
 
-#### Derroting
+#### Derooting
 
 ~~~bash
 nw_reroot -d treefile
@@ -322,4 +322,4 @@ Mendeley has a [web importer](https://www.mendeley.com/reference-management/web-
 Finally, you would link your Mendeley with Overleaf so they automatically get synced and your new papers, get added to the manuscript. You would find more information [here](https://www.overleaf.com/blog/184-mendeley-integration-is-here-import-your-mendeley-reference-library-into-overleaf).
  
 ## InkScape
-[Inkscape](https://inkscape.org/en/) is a professional quality vector graphics software, that we use it sometimes to generate more meaningful figures for the papers. Inkscape runs on Linux, Mac OS X and Windows. 
+[Inkscape](https://inkscape.org/en/) is a professional quality vector graphics software that we sometimes use to generate more meaningful figures for the papers. Inkscape runs on Linux, Mac OS X and Windows. 
