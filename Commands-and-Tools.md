@@ -243,6 +243,37 @@ You would find examples at the given links or at this [tutorial](http://tutorial
 ## reshape2 and reshape
 Two important functions inside the reshape2 package are `dcast` and `melt`, which are used to transform data between wide and tall format, and summarizing it based on some columns and values. You might find this [tutorial](http://seananderson.ca/2013/10/19/reshape.html) useful. 
 
+## reordering levels of data frame
+
+Sometimes we need to represent levels of a data frame in an specific order. To do this we use this command:
+~~~r
+d$V1 <- factor(d$V1, levels = newlevels)
+~~~
+
+Here is an example:
+~~~r
+df <- data.frame(f = 1:4, g = letters[1:4])
+df
+#   f g
+# 1 1 a
+# 2 2 b
+# 3 3 c
+# 4 4 d
+
+levels(df$g)
+# [1] "a" "b" "c" "d"
+
+df$g <- factor(df$g, levels = letters[4:1])
+# levels(df$g)
+# [1] "d" "c" "b" "a"
+
+df
+#   f g
+# 1 1 a
+# 2 2 b
+# 3 3 c
+# 4 4 d
+~~~
 
 ## plyr
 ## scales
