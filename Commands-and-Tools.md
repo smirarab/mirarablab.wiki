@@ -241,7 +241,7 @@ For coloring we use these
 You would find examples at the given links or at this [tutorial](http://tutorials.iq.harvard.edu/R/Rgraphics/Rgraphics.html).
 
 ## reshape2 and reshape
-A very important tool inside reshape2 are `dcast` and `melt`. 
+Two important functions inside the reshape2 package are `dcast` and `melt`, which are used to transform data between wide and tall format, and summarizing it based on some columns and values. You might find this [tutorial](http://seananderson.ca/2013/10/19/reshape.html) useful. 
 
 
 ## plyr
