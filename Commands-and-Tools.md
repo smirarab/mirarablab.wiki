@@ -1,15 +1,19 @@
 # Bash command-line utilities
 
-There are plenty of bash commands that we use to summarize results and do many other things. These are handy tools. The main useful commands that might want to look and become comfortable with to use are listed below
+There are plenty of bash commands that we use to summarize results and do many other things. These are handy tools. The main useful commands that might want to look and become comfortable with to use are listed below. For good Linux tutorials look [here](http://ryanstutorials.net/linuxtutorial/) and [here](http://www.grymoire.com/Unix/). 
 
 #### Sed
-sed (stream editor) is a Unix utility that parses and transforms text, using a simple, compact programming language. 
+[sed](http://www.grymoire.com/Unix/Sed.html) (stream editor) is a Unix utility that parses and transforms text, using a simple, compact programming language. Here is a tutorial for [Sed](http://www.grymoire.com/Unix/Sed.html).
 
 #### Grep
-grep is a command-line utility for searching plain-text data sets for lines matching a regular expression.
+grep is a command-line utility for searching plain-text data sets for lines matching a regular expression. For more information look [here](http://www.grymoire.com/Unix/Grep.html), and [here](https://www.digitalocean.com/community/tutorials/using-grep-regular-expressions-to-search-for-text-patterns-in-linux).
+
 #### Awk
-Awk is a programming language designed for text processing and typically used as a data extraction and reporting tool.
+Awk is a programming language designed for text processing and typically used as a data extraction and reporting tool. For good tutorial look [here](http://www.grymoire.com/Unix/Awk.html).
+
 #### Xargs
+``xargs`` is used to remove or do some operation on long list of file names which were produced by ``find`` or ``grep`` commands. Xargs also can run commands on parallel, which makes it more convenient than `for loops`. A simple handout is available at [here](http://www.unixmantra.com/2013/12/xargs-all-in-one-tutorial-guide.html).
+
 #### Screen
 
 * Some useful Bash commands. Screen is a terminal multiplexer. 
@@ -35,13 +39,22 @@ export TERM=xterm
 #### Pushd/popd
 pushd and popd are commands used to work with the command line directory stack
 #### Head/Tail
-
+To see the first (last) 10 (or any given number) lines of the files we use ``head`` (``tail``) commands in Linux. 
 ####  While, For loop, If statements, test
 #### tar/untar
+To compress and archive many files and folders we use tar. Here is a tutorial for [tar](https://www.ccn.ucla.edu/wiki/index.php/Tar_Tutorial). Note that with tar you would append to an existing archive, or remove uncompressed files after adding them to archive file automatically. There is an option that you could make an archive that are available on a list, or list the files available in an archive. 
+Also, you would use wildcards to extract only specific files from the archive. For more information look [here](https://www.cyberciti.biz/faq/linux-unix-extracting-specific-files/).
+
 #### find
+To find some files we use the command ``find``. For more examples look [here](https://www.tecmint.com/35-practical-examples-of-linux-find-command/), and [here](http://www.thegeekstuff.com/2009/03/15-practical-linux-find-command-examples/). Basically, with ``find`` you would search for folders, files, in a particular path. Also, in your searches you would specify maximum depth or minimum depth for your search.  
+
 #### basename/dirname
+These two names gives you the dirname, or the basename of the files. 
+
 #### hostname
+Gives you the hostname. For example if you are in TSCC, it might return ``tscc-login1.sdsc.edu``, and if you are on Comet it might return ``comet-ln3.sdsc.edu``. 
 #### printf
+You would use printf to format strings, numbers, and generally texts. [Here](http://wiki.bash-hackers.org/commands/builtin/printf) is a tutorial for printf. 
 #### Bash basics, such as:
 * \`command\`
 * $(command)
@@ -62,7 +75,7 @@ rand=$(perl -e 'print int(rand(2**32-1))');
 
 #### Regular expressions
 
-Regular Expressions: a regular expression is a sequence of characters that define a search pattern, mainly for use in string matching, i.e. "find and replace"-like operations.
+Regular Expressions: a regular expression is a sequence of characters that define a search pattern, mainly for use in string matching, i.e. "find and replace"-like operations. For good tutorial look [here](http://www.grymoire.com/Unix/Regular.html), and [here](http://ryanstutorials.net/regular-expressions-tutorial/#learning). 
 
 # Dendropy python package
  
