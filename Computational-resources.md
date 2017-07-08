@@ -174,9 +174,9 @@ Users can ssh into the computing nodes while they are running, and for this user
 
 # Setup ssh keys:
 
-You would follow the instruction here: https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2
+You would follow the instruction [here](https://www.digitalocean.com/community/tutorials/how-to-set-up-ssh-keys--2) to setup passwordless ssh into servers. 
 
-But the general information would be to use "ssk-keygen" command.
+In order to generate a private and public key, you would use `ssh-keygen` command.
 
 ## ssh-keygen
 
