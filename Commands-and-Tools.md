@@ -8,6 +8,14 @@ There are plenty of bash commands that we use to summarize results and do many o
 #### Grep
 grep is a command-line utility for searching plain-text data sets for lines matching a regular expression. For more information look [here](http://www.grymoire.com/Unix/Grep.html), and [here](https://www.digitalocean.com/community/tutorials/using-grep-regular-expressions-to-search-for-text-patterns-in-linux).
 
+We use grep and sed to generate csv files. Lets say that you have files with name `compare_trees.txt` under subfolders, which contains numbers between 0 and 1 as the results of your experiments. You would list all of them with their folder name with the command 
+
+~~~bash
+grep "[0-9]" */compare_trees.txt > results.csv
+~~~ 
+
+After that you might want to use ``sed`` to remove and clean your csv file. 
+ 
 #### Awk
 Awk is a programming language designed for text processing and typically used as a data extraction and reporting tool. For good tutorial look [here](http://www.grymoire.com/Unix/Awk.html).
 
