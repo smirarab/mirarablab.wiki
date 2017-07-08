@@ -123,22 +123,22 @@ The newick utility is another set of useful commands that we frequently use for 
 
 They provided examples and tutorial that you would use.
 
-## Examples
+### Examples
 Here we provide a set of applications of newick utility:
 
-### Derroting
+#### Derroting
 
 ~~~bash
 nw_reroot -d treefile
 ~~~
 
-### Rerooting
+#### Rerooting
 
 ~~~bash
 nw_reroot treefile taxon
 ~~~
 
-### Contracting low support branches
+#### Contracting low support branches
 
 
 Let's say that you want to contract the branches with bootstrap support below or equal to a threshold (e.g. 5%). In this case you would use this:
@@ -148,13 +148,13 @@ nw_ed treefile 'i & (b<=5)' o;
 ~~~
 
 
-### Displaying the tree
+#### Displaying the tree
 
 ~~~bash
 nw_display treefile
 ~~~
 
-### Information regarding the tree 
+#### Information regarding the tree 
 
 To see number of edges, and polytomies in a tree you would use the command
 
@@ -168,18 +168,18 @@ If you want information to be written in horizontal format use this instead
 nw_stats -fl treefile
 ~~~
 
-### Getting the topology
+#### Getting the topology
 
 ~~~bash
 nw_topology treefile
 ~~~
 
-### Getting leaf lables
+#### Getting leaf labels
 ~~~bash
 nw_labels -I treefile
 ~~~
 
-### Drawing bootstrap supports
+#### Drawing bootstrap supports
 
 In order to draw bootstrap supports on a references trees, having bootstrapped trees using newick utilities, you need to first reroot both bootstrapped trees and reference tree from the same place. Then you need to use nw_support.
 
@@ -193,13 +193,15 @@ nw_support referencetree.rerooted bootstraptrees.rerooted > referencetree.reroot
 
 ## Global repository
  
-The github repository [global](https://github.com/smirarab/global).
+The GitHub repository [global](https://github.com/smirarab/global).
 
 *Has many handy tools that we use for many purposes like comparing trees, and computing RF distances between estimated and true gene trees and species trees, summarizing bootstrap information of the trees, converting fasta alignments to phylip, and many other useful commands. 
 
 ## Some useful tools and scripts 
 
 A collection of command-line tools that Niema wrote to make various repetitive tasks more convenient. These tools available [here](https://github.com/niemasd/tools).
+
+The tool called numlist is very useful for a quick summarization of numerical data. 
 
 ## Bootstrapping repository 
 
@@ -217,8 +219,9 @@ The most frequent data structure that we use in R is [data frame](http://www.r-t
 
 ### reading the csv files
 
-Please install R for your own use on your machine. Rstudio is a really good editor 
-Reading a csv file where the separator is space instead of comma. In this file we don't have any header for the columns, and R automatically assigns names to columns with the format V1, V2, etc. 
+Please install R for your own use on your machine. Rstudio is a really good editor. 
+Reading a csv file where the separator is space instead of comma. 
+In this file we don't have any header for the columns, and R automatically assigns names to columns with the format V1, V2, etc. 
 
 ~~~r
 d <-read.csv("file.csv",sep=" ",header=F)
@@ -266,7 +269,7 @@ Two important functions inside the reshape2 package are `dcast` and `melt`, whic
 
 ## reordering levels of data frame
 
-Sometimes we need to represent levels of a data frame in an specific order. To do this we use this command:
+Sometimes we need to represent levels of a data frame in a specific order. To do this we use this command:
 ~~~r
 d$V1 <- factor(d$V1, levels = newlevels)
 ~~~
@@ -306,7 +309,7 @@ You might find [``plyr``](http://seananderson.ca/2013/12/01/plyr.html), ``scales
 
 # Tools for writing papers
 ## LaTex
-For generating manuscripts we use LaTex, which is a document preparation system for high-quality typesetting. For more information you would take a look at [here](https://www.latex-project.org/about/). Here is a good tutorial for [LaTex](https://www.overleaf.com/latex/learn/free-online-introduction-to-latex-part-1)
+For generating manuscripts we use LaTex, which is a document preparation system for high-quality typesetting. For more information, you would take a look at [here](https://www.latex-project.org/about/). Here is a good tutorial for [LaTex](https://www.overleaf.com/latex/learn/free-online-introduction-to-latex-part-1)
 
 ### Overleaf 
 [Overleaf](https://www.overleaf.com) is an online LaTeX and Rich Text collaborative writing and publishing tool, where multiple users can edit and work on a manuscript at the same time. We use Overleaf to write the papers.
