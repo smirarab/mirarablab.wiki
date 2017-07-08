@@ -111,12 +111,7 @@ Job     Charge   3820827       mirarab-group esayyari TSCC         -1 2015-12-01
 Job     Charge   3822304       mirarab-group esayyari TSCC         -1 2015-12-02 05:06:10
 ############################### End of Report ##################################
 ~~~
-## Rscript
 
-### ggplot2
-### reshape2 and reshape
-### plyr
-### scales
 
 # Setup accounts for new users in CALAB:
 This is only useful for the admin of the CALAB who has the root access to CALAB servers. To add accounts, use the following command:
