@@ -148,7 +148,7 @@ for i in `sudo cat ~root/.rhosts`; do
      sudo scp ~root/node_passwd $i:/etc/passwd; 
      sudo scp ~root/node_shadow $i:/etc/shadow; 
 done
-~~~bash
+~~~
 This will update the nodes. However, to make it persistent on reboots:
 
 3) Mount the VNFS
