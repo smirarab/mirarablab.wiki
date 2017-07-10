@@ -72,6 +72,48 @@ You would use printf to format strings, numbers, and generally texts. [Here](htt
 #### paste
 #### join
 #### cut
+Lets you cut out specific columns of a stream (either standard input or a file), where you can specify the delimiter using `-d` and you can specify the fields (columns) you want to extract using `-f`. Note that the columns use 1-based indexing, not 0-based indexing (e.g. the first column is column 1, not column 0).
+
+For example, say I have a file named `test.txt` containing the following:
+```
+NIEMA:1:MOSHIRI:1
+NIEMA:2:MOSHIRI:4
+NIEMA:3:MOSHIRI:9
+```
+If I want to extract the 2nd and 4th columns, I can do the following:
+
+```bash
+cat test.txt | cut -d':' -f2,4
+```
+
+which will output the following:
+
+```
+1:1
+2:4
+3:9
+```
+
+It is also useful to pipe the output of `cut` into `cut` again if there are different delimiters in your data. For example, say I have a file `test.txt` containing the following:
+
+```
+NAME:NIEMA MOSHIRI
+NAME:ERFAN SAYYARI
+```
+
+If I want to cut out the first names only, I can do the following:
+
+```bash
+cat test.txt | cut -d':' -f2 | cut -d' ' -f1
+```
+
+which will output the following:
+
+```
+NIEMA
+ERFAN
+```
+
 #### tr
 #### chmod
 #### scp, and ssh
@@ -201,7 +243,7 @@ The GitHub repository [global](https://github.com/smirarab/global).
 
 A collection of command-line tools that Niema wrote to make various repetitive tasks more convenient. These tools available [here](https://github.com/niemasd/tools).
 
-The tool called numlist is very useful for a quick summarization of numerical data. 
+The tool called `numlist` is very useful for a quick summarization of numerical data. 
 
 ## Bootstrapping repository 
 
