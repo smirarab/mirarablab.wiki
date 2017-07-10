@@ -115,6 +115,39 @@ ERFAN
 ```
 
 #### tr
+Copies the standard input to the standard output with substitution or deletion (using `-d`) of selected characters. Say I have a file `test.txt` containing the following:
+
+```
+Niema Moshiri
+Erfan Sayyari
+```
+
+If I want to replace all spaces with commas, I can do the following:
+
+```bash
+cat test.txt | tr ' ' ','
+```
+
+which will output the following:
+
+```
+Niema,Moshiri
+Erfan,Sayyari
+```
+
+If I want to delete all instances of the character `a`, I can instead do the following:
+
+```bash
+cat test.txt | tr -d 'a'
+```
+
+which will output the following:
+
+```
+Niem Moshiri
+Erfn Syyri
+```
+
 #### chmod
 #### scp, and ssh
 
