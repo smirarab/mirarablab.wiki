@@ -145,9 +145,11 @@ sudo sacctmgr add user USERNAME Account=GROUP_ACCT
 
 where GROUP_ACCT is: miragrp
 
-To set up password for the user use:
+Then set up a temporary password for the user using the command:
 
+~~~bash
 sudo passwd user
+~~~
 
 Finally, to setup things in CALAB for the new users so that they could submit jobs follow these steps:
 
