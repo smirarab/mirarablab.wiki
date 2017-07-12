@@ -1,6 +1,14 @@
 # Clusters and Resources
 
 ## Comet
+
+### Misc commands
+* To start interactive jobs, use something like: 
+~~~ bash
+srun --partition=debug --pty --nodes=1 --ntasks-per-node=24 -t 00:30:00 --wait=0 --export=ALL /bin/bash
+~~~
+this is useful for debugging. 
+
 ## Ranch
 ## CALAB
 ## Toranj
