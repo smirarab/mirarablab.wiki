@@ -2,7 +2,9 @@
 
 ## Comet
 
-### Misc commands
+Refer to the [user guide](http://www.sdsc.edu/support/user_guides/comet.html). Note the difference between queues, including shared queues. Don't ever do analyses that require running time profiling on shared queues. 
+
+#### Misc commands
 * To start interactive jobs, use something like: 
 ~~~ bash
 srun --partition=debug --pty --nodes=1 --ntasks-per-node=24 -t 00:30:00 --wait=0 --export=ALL /bin/bash
