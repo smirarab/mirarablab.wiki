@@ -7,9 +7,14 @@ Refer to the [user guide](http://www.sdsc.edu/support/user_guides/comet.html). N
 #### Misc commands
 * To start interactive jobs, use something like: 
 ~~~ bash
-srun --partition=debug --pty --nodes=1 --ntasks-per-node=24 -t 00:30:00 --wait=0 --export=ALL /bin/bash
+srun --partition=debug --pty --nodes=1 --ntasks-per-node=2 -t 00:30:00 --wait=0 --export=ALL /bin/bash
 ~~~
-this is useful for debugging. 
+
+then, when the job starts, run
+~~~bash
+qstat -n
+~~~
+which shows you the node name (e.g., `comet-14-01`). Then simply ssh to that node. 
 
 ## Ranch
 ## CALAB
