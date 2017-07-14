@@ -5,4 +5,3 @@ In these wiki pages you would find useful information regarding
 * Useful [**tools**](https://github.com/esayyari/mirarablab/wiki/Commands-and-Tools), and scripts that we frequently use to run our experiments on available clusters
 * [**Datasets**](https://github.com/esayyari/mirarablab/wiki/Datasets) that we use in our analyses
 * Detailed description of [**resources**](https://github.com/esayyari/mirarablab/wiki/Computational-resources) available to users.
-
