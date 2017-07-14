@@ -47,9 +47,9 @@ queue name with
 ~~~
 
 ### lsjobs
-To use the hotel, pdafm, and gpu-hotel nodes, you would submit a job via qsub with "-q hotel", "-q pdafm", or "-q gpu-hotel", respectively. 
+To use the hotel, pdafm, and gpu-hotel nodes, you would submit a job via `qsub` with `-q hotel`, `-q pdafm`, or `-q gpu-hotel`, respectively. 
 
-To check the status for each set of nodes, we could use the command "lsjobs" script, which is accessible to users, so you can survey node availability before deciding which queue will most likely get you the fastest response.
+To check the status for each set of nodes, we could use the command `lsjobs` script, which is accessible to users, so you can survey node availability before deciding which queue will most likely get you the fastest response.
  
 ~~~bash
 [esayyari@tscc-login2 ~] lsjobs --property=hotel-node | grep FREE
