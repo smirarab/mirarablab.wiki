@@ -27,7 +27,7 @@ which shows you the node name (e.g., `comet-14-01`). Then simply ssh to that nod
 
 ### yqd
 
-yqd ‹user=<username> to see why the job is waiting. If you want to check
+`yqd --user=<username>` to see why the job is waiting. If you want to check
 who is using the queue at any point, you can simply grep for your home
 queue name with
 
