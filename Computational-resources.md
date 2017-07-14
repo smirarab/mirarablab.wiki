@@ -1,6 +1,4 @@
-# Clusters and Resources
-
-## Comet
+# Comet
 
 Refer to the [user guide](http://www.sdsc.edu/support/user_guides/comet.html). Note the difference between queues, including shared queues. Don't ever do analyses that require running time profiling on shared queues. 
 
@@ -16,13 +14,19 @@ qstat -n
 ~~~
 which shows you the node name (e.g., `comet-14-01`). Then simply ssh to that node. 
 
-## Ranch
-## CALAB
-## Toranj
-## TSCC
+# Ranch
+# CALAB
+
+### Interactive jobs:
+
+~~~bash
+srun --pty --nodes=1 --ntasks-per-node=4 -t 00:12:00 --wait=0 /bin/bash
+~~~
 
 
-### Useful commands: 
+# TSCC
+
+## Useful commands: 
 
 
 ### yqd
