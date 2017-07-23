@@ -8,7 +8,8 @@ and this other [list](http://eceweb.ucsd.edu/~smirarab/2017/03/26/programming.ht
     * This is typically considered one of the best textbooks for introduction to general biology, lightly touching a wide range of biological topics
 
 ### Algorithm Books
-* Moshiri, N., Izhikevich, L. (2016). [*Data Structures*](https://stepik.org/course/Data-Structures-579). This interactive textbook is available online for free
+* Moshiri, N., Izhikevich, L. (2016). [*Data Structures*](https://stepik.org/course/Data-Structures-579)
+    * This interactive textbook is available online for free
 
 ### Bioinformatics
 * Durbin, R., Eddy, S. R., Krogh, A., & Mitchison, G. (1998). Biological sequence analysis: probabilistic models of proteins and nucleic acids. Cambridge university press. This book is available in online format from the [UCSD library](https://www.cambridge.org/core/books/biological-sequence-analysis/921BB7B78B745198829EF96BC7E0F29D)
