@@ -12,10 +12,13 @@ and this other [list](http://eceweb.ucsd.edu/~smirarab/2017/03/26/programming.ht
     * This interactive textbook is available online for free
 
 ### Bioinformatics
-* Durbin, R., Eddy, S. R., Krogh, A., & Mitchison, G. (1998). Biological sequence analysis: probabilistic models of proteins and nucleic acids. Cambridge university press. This book is available in online format from the [UCSD library](https://www.cambridge.org/core/books/biological-sequence-analysis/921BB7B78B745198829EF96BC7E0F29D)
-* Jones, Neil C., and Pavel Pevzner. An introduction to bioinformatics algorithms. MIT press, 2004.
-* Pavel Pevzner has several useful  MOOCs. You can simply watch the [lecture videos](https://www.youtube.com/user/bioinfalgorithms/playlists?sort=dd&view=1&shelf_id=0) to learn about the biological problems and the bioinformatics algorithmic solutions. If you want to tackle the full-on course, you can take the [full online course](https://www.coursera.org/specializations/bioinformatics). If you are at UCSD, instead of taking the course online, you can take the in-person course (CSE 282), which would count for ECE students as a technical. 
-
+* Durbin, R., Eddy, S. R., Krogh, A., & Mitchison, G. (1998). *Biological sequence analysis: probabilistic models of proteins and nucleic acids*. Cambridge university press.
+    * This book is available in online format from the [UCSD library](https://www.cambridge.org/core/books/biological-sequence-analysis/921BB7B78B745198829EF96BC7E0F29D)
+* Compeau, P., Pavel, P. (2015). [*Bioinformatics Algorithms: An Active Learning Approach (2nd Edition)*](https://www.amazon.com/Bioinformatics-Algorithms-Active-Learning-Approach/dp/0990374610)
+    * Pavel Pevzner has several useful  MOOCs that are based on this textbook
+    * You can simply watch the [lecture videos](https://www.youtube.com/user/bioinfalgorithms/playlists?sort=dd&view=1&shelf_id=0) to learn about the biological problems and the bioinformatics algorithmic solutions
+    * If you want to tackle the full-on course, you can take the [full online course](https://www.coursera.org/specializations/bioinformatics)
+    * If you are at UCSD, instead of taking the course online, you can take the in-person course (CSE 282), which would count for ECE students as a technical
 
 ### Phylogenetics
 * This [textbook](http://tandy.cs.illinois.edu/textbook.pdf) from my former advisor, [Tandy Warnow](http://tandy.cs.illinois.edu/)
