@@ -6,6 +6,7 @@ and this other [list](http://eceweb.ucsd.edu/~smirarab/2017/03/26/programming.ht
 ### Biological Books
 * Urry, L. A., Cain, M. L., Wasserman, S. A., Minorsky, P. V., Reece, J. B. (2016). [*Campbell Biology (11th Edition)*](https://www.amazon.com/Campbell-Biology-11th-Lisa-Urry/dp/0134093410).
     * This is typically considered one of the best textbooks for introduction to general biology, lightly touching a wide range of biological topics
+* Klug, W. S., Cummings, M. R., Spencer, C. A., Palladino, M. A. (2015). [*Essentials of Genetics (9th Edition)*](https://www.amazon.com/Essentials-Genetics-9th-Standalone-book/dp/0134047796).
 
 ### Algorithm Books
 * Moshiri, N., Izhikevich, L. (2016). [*Data Structures*](https://stepik.org/course/Data-Structures-579)
