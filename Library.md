@@ -4,6 +4,9 @@ and this other [list](http://eceweb.ucsd.edu/~smirarab/2017/03/26/programming.ht
 # Introductory papers and books
 ## Books
 ### Biological Books
+* Urry, L. A., Cain, M. L., Wasserman, S. A., Minorsky, P. V., Reece, J. B. (2016). [*Campbell Biology (11th Edition)*](https://www.amazon.com/Campbell-Biology-11th-Lisa-Urry/dp/0134093410).
+    * This is typically considered one of the best textbooks for introduction to general biology, lightly touching a wide range of biological topics
+
 ### Algorithm Books
 * Moshiri, N., Izhikevich, L. (2016). [*Data Structures*](https://stepik.org/course/Data-Structures-579). This interactive textbook is available online for free
 
