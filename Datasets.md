@@ -28,10 +28,10 @@ Published in PNAS:
 
 <http://dx.doi.org/10.5061/dryad.12546.2>
 
-| Dataset                       | Species  | Genes | Source
+| Dataset                       | Species  | Genes | Download
 | ------------------------------|----------|-------|----------------------------
-| Plants                        | 104      | 852   | DOI 10.1186/2047-217X-3-17
-| Mammals                       | 37       | 424   | DOI 10.13012/C5BG2KWG
+| Plants                        | 104      | 852   | <http://dx.doi.org/10.1186/2047-217X-3-17>
+| Mammals                       | 37       | 424   | <http://dx.doi.org/10.13012/C5BG2KWG>
 | Insects                       | 144      | 1478  | <http://esayyari.github.io/InsectsData>
 | Xenoturbella Cannon et. al.   | 78       | 213   | <http://dx.doi.org/10.5061/dryad.493b7>
 | Xenoturbella Rouse  et. al.   | 26       | 393   | <http://dx.doi.org/10.5061/dryad.79dq1>
