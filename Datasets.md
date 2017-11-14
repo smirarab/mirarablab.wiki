@@ -26,7 +26,6 @@
 Published in PNAS:
 * Phylogenomics reveals rapid, simultaneous diversification of three major clades of Gondwanan frogs at the Cretaceous-Paleogene boundary, by Feng Y, Blackburn DC, Liang D, Hillis DM, Wake DB, Cannatella DC, Zhang P
 
-<http://dx.doi.org/10.5061/dryad.12546.2>
 
 | Dataset                       | Species  | Genes | Download
 | ------------------------------|----------|-------|----------------------------
@@ -36,7 +35,7 @@ Published in PNAS:
 | Xenoturbella Cannon et. al.   | 78       | 213   | <http://dx.doi.org/10.5061/dryad.493b7>
 | Xenoturbella Rouse  et. al.   | 26       | 393   | <http://dx.doi.org/10.5061/dryad.79dq1>
 | Frogs                         | 164      | 95    | <http://dx.doi.org/10.5061/dryad.12546.2>
-95 genes and >150 species
+
 
 ### Multiind 
 
