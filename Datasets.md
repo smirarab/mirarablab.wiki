@@ -23,17 +23,19 @@
 ### Xi et. al.
 ### Frogs 
 
-| Dataset       | Species  | Genes | Outgroups | Download
-| --------------|----------|-------|-----------|---------
-| Plants \cite{1kp-pilot}  | 104   | 852       | Monomastix opisthostigma,  | DOI 10.1186/2047-217X-3-17
-|                          |       |           | Uronema sp.,               |
-|                          |       |           | Nephroselmis pyriformis,   |
-|                          |       |           | Pyramimonas parkeae        |
-
 Published in PNAS:
 * Phylogenomics reveals rapid, simultaneous diversification of three major clades of Gondwanan frogs at the Cretaceous-Paleogene boundary, by Feng Y, Blackburn DC, Liang D, Hillis DM, Wake DB, Cannatella DC, Zhang P
 
 <http://dx.doi.org/10.5061/dryad.12546.2>
+
+| Dataset                       | Species  | Genes | Source
+| ------------------------------|----------|-------|----------------------------
+| Plants                        | 104      | 852   | DOI 10.1186/2047-217X-3-17
+| Mammals                       | 37       | 424   | DOI 10.13012/C5BG2KWG
+| Insects                       | 144      | 1478  | <http://esayyari.github.io/InsectsData>
+| Xenoturbella Cannon et. al.   | 78       | 213   | DOI 10.5061/dryad.493b7
+| Xenoturbella Rouse  et. al.   | 26       | 393   | DOI 10.5061/dryad.79dq1
+| Frogs                         | 164      | 95    | DOI 10.5061/dryad.12546.2
 
 95 genes and >150 species
 
