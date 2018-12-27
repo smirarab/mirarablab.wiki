@@ -20,7 +20,48 @@ After that you might want to use ``sed`` to remove and clean your csv file.
 Awk is a programming language designed for text processing and typically used as a data extraction and reporting tool. For good tutorial look [here](http://www.grymoire.com/Unix/Awk.html).
 
 #### Xargs
-``xargs`` is used to remove or do some operation on long list of file names which were produced by ``find`` or ``grep`` commands. Xargs also can run commands on parallel, which makes it more convenient than `for loops`. A simple handout is available at [here](http://www.unixmantra.com/2013/12/xargs-all-in-one-tutorial-guide.html).
+``xargs`` is used to remove or do some operation on long list of file names which were produced by ``find`` or ``grep`` commands. Xargs also can run commands on parallel, which makes it more convenient than `for loops`. A simple handout is available [here](http://www.unixmantra.com/2013/12/xargs-all-in-one-tutorial-guide.html).
+
+#### Parallel
+GNU ``parallel`` s a shell tool for executing jobs in parallel using one or more computers. A job can be a single command or a small script that has to be run for each of the lines in the input. The typical input is a list of files, a list of hosts, a list of users, a list of URLs, or a list of tables. A job can also be a command that reads from a pipe. GNU ``parallel`` can then split the input and pipe it into commands in parallel. A tutorial for using GNU ``parallel`` is available [here](https://www.gnu.org/software/parallel/parallel_tutorial.html).
+
+For example, to run a script called ``myscript`` on all files with the file extension ``.tre`` with 5 jobs in parallel at a time, you can do the following:
+
+```bash
+parallel --jobs 5 ./myscript {} ::: *.tre
+```
+
+To direct standard output to a file or pipe, the ``>`` or ``|`` characters have to be wrapped in quotation marks, i.e., ``">"`` and ``"|"``. For example, you can do the following to gzip the output of ``myscript`` on the fly:
+
+```bash
+parallel --jobs 5 ./my_script "|" gzip ">" {}.out.gz ::: *.tre
+```
+
+You can also nest loops to obtain the Cartesian product. Below is an example:
+
+```bash
+parallel --jobs 1 echo "Iteration {2}: {1} shark, do do do do do do" ::: Baby Mommy Daddy Grandma Grandpa ::: $(seq 1 3) 
+```
+
+This will output the following:
+
+```
+Iteration 1: Baby shark, do do do do do do
+Iteration 2: Baby shark, do do do do do do
+Iteration 3: Baby shark, do do do do do do
+Iteration 1: Mommy shark, do do do do do do
+Iteration 2: Mommy shark, do do do do do do
+Iteration 3: Mommy shark, do do do do do do
+Iteration 1: Daddy shark, do do do do do do
+Iteration 2: Daddy shark, do do do do do do
+Iteration 3: Daddy shark, do do do do do do
+Iteration 1: Grandma shark, do do do do do do
+Iteration 2: Grandma shark, do do do do do do
+Iteration 3: Grandma shark, do do do do do do
+Iteration 1: Grandpa shark, do do do do do do
+Iteration 2: Grandpa shark, do do do do do do
+Iteration 3: Grandpa shark, do do do do do do
+```
 
 #### Screen
 
