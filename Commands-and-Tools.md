@@ -40,27 +40,27 @@ parallel --jobs 5 ./my_script "|" gzip ">" {}.out.gz ::: *.tre
 You can also nest loops to obtain the Cartesian product. Below is an example:
 
 ```bash
-parallel --jobs 1 echo "Iteration {2}: {1} shark, do do do do do do" ::: Baby Mommy Daddy Grandma Grandpa ::: $(seq 1 3) 
+parallel --jobs 1 echo "{1} shark, doo doo doo doo doo doo \({2}\)" ::: Baby Mommy Daddy Grandma Grandpa ::: $(seq 1 3)
 ```
 
 This will output the following:
 
 ```
-Iteration 1: Baby shark, do do do do do do
-Iteration 2: Baby shark, do do do do do do
-Iteration 3: Baby shark, do do do do do do
-Iteration 1: Mommy shark, do do do do do do
-Iteration 2: Mommy shark, do do do do do do
-Iteration 3: Mommy shark, do do do do do do
-Iteration 1: Daddy shark, do do do do do do
-Iteration 2: Daddy shark, do do do do do do
-Iteration 3: Daddy shark, do do do do do do
-Iteration 1: Grandma shark, do do do do do do
-Iteration 2: Grandma shark, do do do do do do
-Iteration 3: Grandma shark, do do do do do do
-Iteration 1: Grandpa shark, do do do do do do
-Iteration 2: Grandpa shark, do do do do do do
-Iteration 3: Grandpa shark, do do do do do do
+Baby shark, doo doo doo doo doo doo (1)
+Baby shark, doo doo doo doo doo doo (2)
+Baby shark, doo doo doo doo doo doo (3)
+Mommy shark, doo doo doo doo doo doo (1)
+Mommy shark, doo doo doo doo doo doo (2)
+Mommy shark, doo doo doo doo doo doo (3)
+Daddy shark, doo doo doo doo doo doo (1)
+Daddy shark, doo doo doo doo doo doo (2)
+Daddy shark, doo doo doo doo doo doo (3)
+Grandma shark, doo doo doo doo doo doo (1)
+Grandma shark, doo doo doo doo doo doo (2)
+Grandma shark, doo doo doo doo doo doo (3)
+Grandpa shark, doo doo doo doo doo doo (1)
+Grandpa shark, doo doo doo doo doo doo (2)
+Grandpa shark, doo doo doo doo doo doo (3)
 ```
 
 #### Screen
