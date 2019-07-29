@@ -12,32 +12,30 @@ Change to the created directory. Now you need to create 3 files for your package
 
 meta.yaml contains the meta data of your package. For example, the meta.yaml for the package TreeShrink is as follow:
 
-`
-package:
-  name: treeshrink
-  version: 1.3.1
+`package:`
+  `name: treeshrink`
+  `version: 1.3.1`
 
-source:
-  #path: ../../
-  git_rev: master
-  git_url: https://github.com/uym2/TreeShrink.git
-requirements:
-  host:
-    - python
-    - setuptools
+`source:`
+  `git_rev: master`
+  `git_url: https://github.com/uym2/TreeShrink.git`
+`requirements:`
+  `host:`
+    `- python`
+    `- setuptools`
 
-  run:
-    - python
+  `run:`
+    `- python`
 
-test:
-  imports:
-    - treeshrink
+`test:`
+  `imports:`
+    `- treeshrink`
 
-about:
-  home: https://github.com/uym2/TreeShrink
-  license: GNU GENERAL PUBLIC LICENSE
-  license_file: LICENSE 
-`
+`about:`
+  `home: https://github.com/uym2/TreeShrink`
+  `license: GNU GENERAL PUBLIC LICENSE`
+  `license_file: LICENSE `
+
 ### Build, install, and upload the package
 ### Convert the packages to other platforms
 ### Locate the uploaded packages
