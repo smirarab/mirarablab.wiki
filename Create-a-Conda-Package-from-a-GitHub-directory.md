@@ -10,8 +10,39 @@ On your local machine, create a directory for your package
 
 Change to the created directory. Now you need to create 3 files for your package: meta.yaml, build.sh, and bld.bat. 
 
-meta.yaml contains the meta data of your package. For example, the meta.yaml for the package TreeShrink is as follow:
+### Create meta.yaml 
+The file meta.yaml contains the meta data of your package. As an example, the meta.yaml for the package TreeShrink is as follow:
 
+> package:
+>>  name: treeshrink
+
+>>  version: 1.3.1
+
+> source:
+>>  git_rev: master
+
+>>  git_url: https://github.com/uym2/TreeShrink.git
+
+> requirements:
+>> host:
+>>>    - python
+>>>    - setuptools
+
+>> run:
+>>>    - python
+
+> test:
+>> imports:
+>>>    - treeshrink
+
+> about:
+>>  home: https://github.com/uym2/TreeShrink
+
+>>  license: GNU GENERAL PUBLIC LICENSE
+
+>>  license_file: LICENSE
+
+### Create build.sh and bld.bat
 
 ### Build, install, and upload the package
 ### Convert the packages to other platforms
