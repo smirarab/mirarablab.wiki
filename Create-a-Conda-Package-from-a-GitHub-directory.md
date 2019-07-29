@@ -12,6 +12,7 @@ Change to the created directory. Now you need to create 3 files for your package
 
 meta.yaml contains the meta data of your package. For example, the meta.yaml for the package TreeShrink is as follow:
 
+`
 package:
   name: treeshrink
   version: 1.3.1
@@ -36,7 +37,7 @@ about:
   home: https://github.com/uym2/TreeShrink
   license: GNU GENERAL PUBLIC LICENSE
   license_file: LICENSE 
-
+`
 ### Build, install, and upload the package
 ### Convert the packages to other platforms
 ### Locate the uploaded packages
