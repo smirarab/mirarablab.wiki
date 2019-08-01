@@ -63,7 +63,20 @@ Similarly, bld.bat for TreeShrink should contain the following two commands
 
 `if errorlevel 1 exit 1`
 
-### Build, install, and upload the package
+### Build and install the package
+Use conda-build to build the package
+
+`conda-build treeshrink`
+
+When conda build is finished, it displays the package filename and location.
+
+To install the package to your local machine, type
+
+`conda install --use-local treeshrink` 
+
 ### Convert the packages to other platforms
+
+### Upload the package to Anaconda cloud
+
 ### Locate the uploaded packages
 https://anaconda.org/uym2/treeshrink
